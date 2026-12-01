@@ -24,17 +24,12 @@ theme = Jetbrains.toml
 # theme = "Solarized Osaka Night"
 
 
-# font-family="JetBrainsMono Nerd Font"
+font-family="JetBrainsMono Nerd Font"
 # font-family="GeistMono Nerd Font Mono"
-font-family="ZedMono Nerd Font"
+# font-family="ZedMono Nerd Font"
 # font-family="GeistMono Nerd Font"
 # font-family="FiraCode Nerd Font"
 # font-family="Terminess Nerd Font Mono"
 
 #  background-opacity=0.95
-
-
-
-
-
 
