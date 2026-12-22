@@ -31,5 +31,6 @@ font-family="JetBrainsMono Nerd Font"
 # font-family="FiraCode Nerd Font"
 # font-family="Terminess Nerd Font Mono"
 
-#  background-opacity=0.95
+background-opacity = 0.8
+background-blur = true
 
