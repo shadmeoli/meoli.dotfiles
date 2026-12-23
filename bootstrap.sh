@@ -11,11 +11,6 @@ TARGET_HOME="${DOTFILES_TARGET_HOME:-$HOME}"
 BACKUP_STAMP="$(date +%Y%m%d-%H%M%S)"
 BACKUP_DIR="${TARGET_HOME}/.dotfiles-backup/${BACKUP_STAMP}"
 
-
-# setup tailscale
-yes | curl -fsSL https://tailscale.com/install.sh | sh
-
-
 usage() {
   printf '%s\n' \
     'Usage: ./bootstrap.sh [options]' \
@@ -98,6 +93,13 @@ install_system_packages() {
   else
     warn 'Unsupported package manager. Install the packages listed in README.md manually.'
   fi
+}
+
+install_tailscale() {
+  ((INSTALL_PACKAGES)) || return 0
+  if have tailscale && ((FORCE_TOOLS == 0)); then return 0; fi
+  log 'Installing Tailscale'
+  download_and_run sh https://tailscale.com/install.sh
 }
 
 backup_and_link() {
@@ -301,6 +303,7 @@ install_languages() {
 main() {
   [[ "$(uname -s)" == Linux ]] || { printf 'This headless profile currently supports Linux only.\n' >&2; exit 1; }
   install_system_packages
+  install_tailscale
   ensure_submodules
   link_dotfiles
   if ((LINK_ONLY)); then
