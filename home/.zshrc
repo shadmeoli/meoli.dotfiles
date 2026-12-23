@@ -1,4 +1,4 @@
-export PATH=/home/shadrack/.opencode/bin:$PATH
+export PATH=$HOME/.opencode/bin:$PATH
 
 # Interactive, headless-friendly Zsh configuration.
 [[ -o interactive ]] || return
@@ -60,10 +60,10 @@ autoload -Uz compinit && compinit -C
 . "$HOME/.local/share/../bin/env"
 
 # opencode
-export PATH=/home/shadrack/.opencode/bin:$PATH
+export PATH=$HOME/.opencode/bin:$PATH
 
 # pnpm
-export PNPM_HOME="/home/shadrack/.local/share/pnpm"
+export PNPM_HOME="$HOME/.local/share/pnpm"
 case ":$PATH:" in
   *":$PNPM_HOME:"*) ;;
   *) export PATH="$PNPM_HOME:$PATH" ;;
