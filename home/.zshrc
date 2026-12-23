@@ -47,8 +47,6 @@ fi
 source "$XDG_CONFIG_HOME/zsh/aliases.zsh"
 [[ -r "$XDG_CONFIG_HOME/zsh/local.zsh" ]] && source "$XDG_CONFIG_HOME/zsh/local.zsh"
 
-# opencode
-export PATH=/home/meoli/.opencode/bin:$PATH
 
 
 # >>> grok installer >>>
