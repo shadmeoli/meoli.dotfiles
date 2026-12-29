@@ -1,0 +1,23 @@
+# QA Evergreen: ported from ~/.config/nvim/colors/qa-evergreen.lua
+background = #0B1516
+foreground = #F2F5F1
+cursor-color = #84B89D
+cursor-text = #0B1516
+selection-background = #1E383A
+selection-foreground = #F2F5F1
+palette = 0=#0D1A1B
+palette = 1=#E07A75
+palette = 2=#84B89D
+palette = 3=#E5C48D
+palette = 4=#86B8D4
+palette = 5=#A7D8BD
+palette = 6=#8DC2D0
+palette = 7=#DCE6E1
+palette = 8=#4E6865
+palette = 9=#E07A75
+palette = 10=#8CE0B5
+palette = 11=#E6B87A
+palette = 12=#86B8D4
+palette = 13=#7AD3AA
+palette = 14=#8DC2D0
+palette = 15=#F2F5F1

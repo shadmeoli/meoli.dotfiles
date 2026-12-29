@@ -7,7 +7,8 @@ term=xterm-256color
 # theme="Ayu Mirage"
 # theme="Atom"
 
-theme = Jetbrains.toml
+# theme = Jetbrains.toml
+theme = qa-evergreen
 # theme="/home/meoli/.config/ghostty/themes/poimandres-light.toml"
 # theme="/home/meoli/.config/ghostty/themes/xcodetheme.toml"
 # theme="/home/meoli/.config/ghostty/themes/poimandres.toml"
