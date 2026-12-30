@@ -1,4 +1,5 @@
-palette = "quiet"
+# Keep in sync with config/nvim/colors/qa-evergreen.lua
+palette = "qa_evergreen"
 
 format = """
 $directory$git_branch\
@@ -11,24 +12,34 @@ $line_break\
 $character
 """
 
-[palettes.quiet]
-blue = "#7aa2f7"
-purple = "#bb9af7"
-green = "#9ece6a"
-yellow = "#e0af68"
-cyan = "#7dcfff"
-red = "#f7768e"
+[palettes.qa_evergreen]
+bg = "#0B1516"
+bg_alt = "#0D1A1B"
+fg = "#F2F5F1"
+fg_soft = "#DCE6E1"
+fg_dim = "#8FA3A0"
+comment = "#5B7A73"
+mint = "#84B89D"
+mint_bright = "#8CE0B5"
+emerald = "#7AD3AA"
+sage = "#A7D8BD"
+sand = "#E5C48D"
+amber = "#E6B87A"
+cyan = "#8DC2D0"
+sky = "#86B8D4"
+coral = "#E07A75"
 
 [directory]
-style = "bold blue"
+style = "bold mint_bright"
 read_only = " "
+read_only_style = "coral"
 truncation_length = 1
 truncate_to_repo = true
 
 [git_branch]
 symbol = " "
 format = "[$symbol $branch]($style) "
-style = "bold purple"
+style = "bold sky"
 
 [git_status]
 disabled = true
@@ -39,13 +50,13 @@ disabled = true
 [nodejs]
 symbol = " "
 format = "[$symbol($version )]($style)"
-style = "green"
+style = "emerald"
 disabled = false
 
 [python]
 symbol = " "
 format = "[$symbol($version )(\\($virtualenv\\) )]($style)"
-style = "yellow"
+style = "sand"
 disabled = false
 
 [golang]
@@ -57,15 +68,15 @@ disabled = false
 [java]
 symbol = " "
 format = "[$symbol($version )]($style)"
-style = "red"
+style = "coral"
 disabled = false
 
 [cmd_duration]
 min_time = 3000
 format = "[$duration]($style) "
-style = "yellow"
+style = "amber"
 
 [character]
-success_symbol = "[❯](green)"
-error_symbol = "[❯](bold red)"
-vimcmd_symbol = "[❮](purple)"
+success_symbol = "[❯](mint_bright)"
+error_symbol = "[❯](bold coral)"
+vimcmd_symbol = "[❮](sand)"
